@@ -1,0 +1,38 @@
+{{{
+#!html
+
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><i class="fa fa-camera bfs"></i></span>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
+      <h1 class="section-heading">ZOO Pictures</h1>
+      <h2 class="sub-heading">Shooting ZOO moments</h2>
+      <div class="well well well-heading">
+	<p class="intnp">...</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="row no-gutters">
+      <div class="col-xs-6 col-sm-3 kitten-box"><img src="../../img/ZOOtexture.jpg" class="img-responsive" alt="ZOO Tshirt texture"></div>
+      <div class="col-xs-6 col-sm-3 kitten-box"><img src="../../img/ZOOmonkeys.jpg" class="img-responsive" alt="ZOO monkeys"></div>
+      <div class="col-xs-6 col-sm-3 kitten-box"><img src="../../img/ZOOworkshop.jpg" class="img-responsive" alt="ZOO workshop"></div>
+      <div class="col-xs-6 col-sm-3 kitten-box"><img src="http://placehold.it/400x200/CCCCCC/ffffff&amp;text=preview" alt="kittens"></div>
+    </div>
+
+
+<div class="bblocks">
+ <div class="container">
+  <div class="row zserv">
+   <div class="col-md-12 text-center">
+      <h1 class="stw"><a href="">sdfs</a></h1>
+     </div>
+   </div>
+</div>
+</div>
+
+}}}

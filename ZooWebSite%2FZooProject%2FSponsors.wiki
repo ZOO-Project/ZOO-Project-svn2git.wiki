@@ -1,0 +1,9 @@
+= ZOO Sponsors =
+
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/geolabs-logo.png,link=http://www.geolabs.fr,center,title="GeoLabs SARL",width=156px)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/neogeo-logo.png,link=http://www.neogeo-online.net, center,title="Neogeo Technologies",width=156px)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/apptech-logo.png,link=http://www.apptec.co.jp/, center,title="Applied Technologies",width=156px)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/3liz-logo.png,link=http://www.3liz.com, center,title="3LIZ SARL",width=156px)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/gateway-logo.png,link=http://www.gatewaygeomatics.com/, center,title="Gateway Geomatics",width=156px)]]
+
+[/../site/Sponsorship Become a sponsor !]

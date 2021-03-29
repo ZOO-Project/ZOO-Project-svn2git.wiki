@@ -1,0 +1,111 @@
+= ZOO-Project Events =
+
+== Upcoming events ==
+
+More to come ...
+
+== Past events ==
+
+* Presentation: "ZOO-Project 1.5.0: News about the Open WPS Platform" [http://2015.foss4g.org FOSS4G 2015] - Sept. 16 2015 - Seoul,  Korea. 
+
+* Workshop: "ZOO-Project Introduction Workshop" [http://2015.foss4g.org FOSS4G 2015] - Sept. 14 2015 - Seoul,  Korea. 
+
+* Presentation: "OTB Support in ZOO-Project" at [http://wiki.orfeo-toolbox.org/index.php/OTB_Users_meeting_and_hackfest_2015 OTB Users meeting and hackfest 2015] - Jun. 3 2015 - Toulouse,  France. 
+
+* Presentation: "ZOO-Project 1.4.0: news about the Open WPS Platform" at [http://foss4g-asia.org/2014 FOSS4G-ASIA 2014] - Dec. 3 2014 - Bangkok,  Thailand. 
+
+* Workshop: "Deploying Web Processing Services using ZOO-Project" at at [http://foss4g-asia.org/2014 FOSS4G-ASIA 2014] - Dec. 2 2014 - Bangkok,  Thailand. 
+
+* Presentation: "ZOO-Project 1.4.0: news about the Open WPS Platform" at [http://2014.foss4g.org FOSS4G 2014] - Sept. 8 2014 - Portland, OR([https://2014.foss4g.org/schedule/]). 
+
+* Workshop: "Deploying Web Processing Services using ZOO-Project – Examples of Python based WPS using !PgRouting" at [https://2014.foss4g.org/schedule/workshops/ FOSS4G 2014] - Sept. 8 2014 - Portland, OR([https://2014.foss4g.org/schedule/workshops/]). 
+
+* Presentation: "ZOO-Project 1.4.0: news about the Open WPS Platform" at [http://www.foss4g-e.org/content/zoo-project-140-news-about-open-wps-platform FOSS4G Europe 2014] - July. 15th 2014 - Bremen, Germany. 
+
+* Workshop: "Création d'une application web de recherche de plus courts chemins basée sur la norme WPS" at [http://foss4g.osgeo.fr/ FOSS4G-FR 2014] - May 20th 2014 - [http://www.ensg.eu/ ENSG] Marne-la-Vallée, France.
+
+* Presentation: "ZOO-Project 1.4: Nouveautés de la plateforme WPS libre" at [http://2013.foss4g.org FOSS4G 2013 ] - May 22th 2014 - [http://www.ensg.eu/ ENSG] Marne-la-Vallée, France (ref. [http://foss4g.fr/Programme here]).
+
+* Presentation: "ZOO-Project 1.3.0 : the WPS developing environment" at [http://2013.foss4g.org FOSS4G 2013 ] - Unknown - Nottingham, England (ref. [http://2013.foss4g.org/provisional/index.html provisional]).
+
+* Workshop: "ZOO-Project play with building blocks to build pgRouting web application" at [http://2013.foss4g.org FOSS4G 2013 ] - Sept. 18 2013 - Nottingham, England ([http://2013.foss4g.org/conf/programme/workshops#W6 schedule]). See the [/../site/ZooWorkshop2013/Invitation Workshop invitation flyer]
+
+* Presentation: "ZOO-Project 1.3.0 the WPS development environment" at [http://2013.foss4g-cee.org/ FOSS4G-CEE 2013  ] - June 18th - Bucharest, Romania
+
+* Workshop: "ZOO-Project playing with building blocks to build pgRouting web application" at [http://2013.foss4g-cee.org/ FOSS4G-CEE 2013  ]  - June 17th - Bucharest, Romania
+
+* Presentation: "ZOO-Project 1.3: Nouveautés de la plateforme WPS libre" at [http://frog.osgeo.fr FROG 2013  ] - June 10th - Saint-Mandé, France
+
+* Presentation: "Calcul d'itinéraire en WPS" at [http://frog.osgeo.fr FROG 2013  ]  - June 10th - Saint-Mandé, France
+
+* Workshop "Practical Introduction to ZOO-Project by playing with building blocks" at [http://geomatica.como.polimi.it/ Laboratorio di Geomatica - Politecnico di Milano] - May 29th 2012 - Como, Italy
+
+* ZOO-Project Workshop "Practical Introduction to ZOO-Project by playing with building blocks" at [http://foss4g-cee.org/ FOSS4G-CEE] - May 21th 2012 - Prague, Czech republic
+
+* Workshop: "Practical Introduction to ZOO-Project" at [http://www.osgeo.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/foss4g-2011-osaka/ FOSS4G Osaka 2011] - Nov. 9 - Osaka, JAPAN (ref. [http://www.osgeo.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/foss4g-2011-osaka/foss4g-2011-osaka-ho/ workshop list]). 
+
+* Presentation: "ZOO-Project Status: Past, Present and Future steps" at [http://www.osgeo.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/foss4g-2011-tokyo/ FOSS4G Tokyo 2011] - Nov. 7 - Tokyo, JAPAN (ref. [http://www.osgeo.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/foss4g-2011-tokyo/foss4g-2011-tokyo-tt/ time table]).
+
+* Workshop: "Practical Introduction to ZOO-Project" at [http://www.osgeo.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/foss4g-2011-tokyo/ FOSS4G Tokyo 2011] - Nov. 5 - Osaka, JAPAN [http://www.osgeo.jp/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/foss4g-2011-tokyo/foss4g-2011-tokyo-ho/ workshop list]. 
+
+* Presentation: "ZOO-Project Status: Past, Present and Future steps" at [http://2011.foss4g.org/ FOSS4G 2011] - Sep. 15 - Denver, Colorado, USA ([http://2011.foss4g.org/sessions/zoo-project-status-past-present-and-future-steps details])
+
+* Workshop: "Practical Introduction to ZOO-Project and WPS Services development" at [http://2011.foss4g.org/ FOSS4G 2011] - Sep. 13 - Denver, Colorado, USA. See the [http://www.zoo-project.org/trac/wiki/ZooWorkshop2011/Invitation Workshop invitation flyer] ([http://2011.foss4g.org/sessions/practical-introduction-zoo-project-and-wps-services-development details])
+
+* ZOO Presentation at [http://www.icc2011.fr/ ICC 2011] - Jul. 7 - Paris, France ([http://www.icc2011.fr/scientific-programme/detailled-programme/ program page])
+
+* ZOO & GRASS integration presentation at [http://geoinformatics.fsv.cvut.cz/gwiki/Geoinformatics_FCE_CTU_2011 Geoinformatics FCE CTU 2011 ] - May 19-20 2011 - Prague, Czech Republic
+
+* ZOO Presentation at [http://www.rencontres-sig-la-lettre.fr/ SIG La Lettre 2011] - May. 17 - Paris, France ([http://www.rencontres-sig-la-lettre.fr/interoperabilite-encore-bien-des-chantiers/ program page])
+
+* ZOO Presentation at [http://www.geospatialworldforum.org/ GWF 2011] - Jan. 18-21 2011 - Hyderabad, India
+
+* ZOO Presentation at [http://wgrass.media.osaka-cu.ac.jp/gisideas10/ GIS-IDEAS 2010] - Dec. 9-11 2010 - Hanoi, Vietnam
+
+* ZOO Workshop at [http://www.osaka-cu.ac.jp/index-e.html OCU] - Nov. 25th 2010 - Osaka, JAPAN
+
+* ZOO Presentation - [http://osgeo.org.cn/?q=node/44 Geography Institute] - Nov. 23th 2010 - Beijing, CHINA
+
+* ZOO Workshop at Chinese University of Mining and Technologies of Beijing, [http://www.cumtb.edu.cn/ CUMTB]  - Nov. 22th 2010 - Beijing, CHINA
+
+* ZOO  Lecture at [http://www.cumtb.edu.cn/ CUMTB] - Nov. 19th 2010 "Introduction to ZOO Project - An Open WPS Platform" - Beijing, CHINA
+
+* ZOO Workshop at [http://www.gfoss.it/drupal/gfossday2010 GFOSS DAY 2010] - Nov. 18th 2010 - Foligno, ITALY
+
+* Introduction to ZOO workshop at [http://www.osgeo.jp/foss4g2010-in-osaka/ FOSS4G 2010 conference] - Nov. 7th 2010 - Osaka, JAPAN
+
+* ZOO presentation at [http://www.osgeo.jp/foss4g2010-in-osaka/ FOSS4G 2010 conference] - Nov. 6th 2010 - Osaka, JAPAN
+
+* Introduction to ZOO workshop at [http://www.osgeo.jp/foss4g2010-in-osaka/ FOSS4G 2010 conference] - Nov. 2nd 2010 - Tokyo, JAPAN
+
+* ZOO presentation at [http://www.osgeo.jp/foss4g2010-in-osaka/ FOSS4G 2010 conference] - Nov. 1st 2010 - Tokyo, JAPAN
+
+* ZOO presentation at [http://2010.foss4g.org/ FOSS4G 2010 conference] - Sept. 9th 2010 - Barcelona, SPAIN
+
+* [http://2010.foss4g.org/workshop07.php ZOO workshop] at [http://2010.foss4g.org/ FOSS4G 2010 conference] - Sept. 6th 2010 - Barcelona, SPAIN . See the [/../site/ZooWorkshop2010/Invitation Workshop invitation flyer]
+
+* ZOO presentation at [http://webmgs2010.como.polimi.it/ WebMGS 2010 conference] - Aug. 26th 2010 - Como, ITALY
+
+* ZOO presentation at [http://www.opensourcegis.org.uk/ OSGIS 2010 conference] - Jun. 22nd 2010 - Nottingham, UK
+
+* ZOO presentation at [http://mpba.fbk.eu/en/node/115 WPS and scientific computing for climate change workshop] - May. 13th 2010 - Trento, ITALY
+
+* ZOO presentation at [http://www.rencontres-sig-la-lettre.fr/ Rencontres SIG La Lettre] - May. 5th 2010- Paris, FRANCE
+
+* ZOO presentation at [http://geoseminaire2010.teledetection.fr/ GéoSéminaire 2010] - March. 2nd 2010- Montpellier, FRANCE
+
+* ZOO presentation at [http://www.vnu.edu.vn/en/ International workshop on Area Informatic 2010] - Feb. 1st 2010- Hanoi, VIETNAM
+
+* ZOO presentation at [http://www.osgeo.jp/foss4g2009-in-osaka/ FOSS4G 2009 Osaka] - Nov. 6th 2009 - Osaka, JAPAN
+
+* ZOO presentation at [http://www.osgeo.jp/foss4g2009-in-tokyo/ FOSS4G 2009 Tokyo] - Nov. 1st 2009 - Tokyo, JAPAN
+
+* ZOO presentation at [http://2009.foss4g.org/ FOSS4G 2009 conference] - Oct. 22nd 2009 - Sydney, AUSTRALIA
+
+* ZOO presentation at [http://www.chula.ac.th/ GIS workshop] - Oct. 17th 2009 - Bangkok, THAILAND
+
+* ZOO presentation at [http://www.chula.ac.th/ GIS workshop] - Oct. 17th 2009 - Bangkok, THAILAND
+
+* ZOO presentation at [http://www.ait.ac.th/ Asian Institute of Technology] - Oct. 16th 2009 - Bangkok, THAILAND
+
+* ZOO presentation at [http://www.osgeo.jp/ OSGeo Japan Event] - Sept. 12th 2009 - Osaka, JAPAN

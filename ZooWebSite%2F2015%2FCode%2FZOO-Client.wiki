@@ -1,0 +1,38 @@
+{{{
+#!html
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><img src="/img/zoo-yak.png" class="img-responsive circ"/></span>
+    </div>
+    <div class="col-xs-12 col-sm-10 col-lg-10 text-center">	
+      <h1 class="section-heading">ZOO-Client</h1>
+      <h2 class="sub-heading">WPS JavaScript Client</h2>
+      <div class="well well well-heading">
+	<p class="intnp"><b>ZOO-Client</b> is a client-side JavaScript API which  for interacting with WPS Services from a web application. It is helpful to send requests to any WPS compliant server and to parse the output response using simple JavaScript methods.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bblock">
+ <div class="container">
+  
+  </div>
+</div>
+
+
+<div class="bblockb">
+  
+ </div>
+
+
+
+<div class="paper">
+ <div class="container mtp mbp text-center">
+  <div class="col-xs-12 col-sm-12 col-lg-12 text-center">   
+       <a href="http://zoo-project.org/doc/_build/html/client/index.html" class="btn btn-zoo btn-lg text-center"><i class="fa fa-book"></i> ZOO-Client documentation</a>
+  </div>
+  </div>
+</div>
+}}}

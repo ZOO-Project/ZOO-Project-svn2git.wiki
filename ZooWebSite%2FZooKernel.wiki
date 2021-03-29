@@ -1,0 +1,12 @@
+= ZOO-Kernel =
+
+ZOO Kernel is the heart of the [http://zoo-project.org ZOO-Project]. 
+
+ZOO-Kernel is a powerful server-side C Kernel which makes it possible to manage and chain Web services, by loading dynamic libraries and handling them as on-demand Web services. The ZOO Kernel is written in C language, and supports several common programming languages in order to connect to numerous libraries and models.
+
+'''Read the [http://zoo-project.org/docs/kernel/index.html ZOO-Kernel documentation]'''
+
+'''Check the [http://zoo-project.org/trac/browser/branches/branch-1.2/zoo-kernel ZOO-Kernel source code]'''
+
+
+

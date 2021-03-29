@@ -1,0 +1,96 @@
+  <footer>
+    <div class="container">
+      <div class="row">
+	<div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+	  <h2 class="sub">Sponsors</h2>
+	    <center>
+	    <a href="http://geolabs.fr" class="ung"></a>
+	    </center>
+	  <ul class="ch-grid-pm">
+	    <li>
+	      <a href="http://publicamundi.eu/" target="_blank" class="ch-item-pm ch-img-pm">
+		<div class="ch-info-wrap ch-info-wrap-pm">
+		  <div class="ch-info-pm">
+		    <div class="ch-info-front ch-img-pm"></div>
+		    <div class="ch-info-back "></div>
+		  </div>
+		</div>
+	      </a>
+	    </li>
+	  </ul>
+</br></br>
+	    <center>
+<a href="/new/Get involved/Sponsorship" class="btn btn-warning btn-lg btnf mtp">All sponsors</a>
+</center>	    
+
+	</div>
+	<div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+	  <h2 class="sub">Related links</h2>
+	  <div class="col-lg-12 col-sm-12 col-xs-12">
+	    <center>
+	    <a href="http://osgeo.org" class="una">
+               <!-- <img src="/img/osgeo-tagline.svg" type="image/svg+xml" /> -->
+               <embed src="/img/osgeo-logo-white.svg" type="image/svg+xml" />
+            </a>
+	    <p class="int mt">ZOO-Project is an incubating software of the Open Source Geospatial Foundation</p>
+	    </center>
+	    </div>
+	  <div class="col-lg-12 col-sm-12 col-xs-12">
+	    <center>
+	    <a href="http://www.opengeospatial.org/standards/wps" class="unb"></a>
+	    <p class="int mt2">ZOO-Project implements the WPS standard of the Open Geospatial Consortium</p>
+	  </center>
+	    </div>
+	</div>
+	<div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+	  <h2 class="sub">Next event</h2>
+         <!--
+	  <div class="col-lg-12 col-sm-12 col-xs-6">
+	    <center>
+	      <a href='http://europe.foss4g.org/2017/' target='_blank'>
+	       <img src="/img/FOSS4G-Europe-2017_web-badge.png" width="200" height="200" alt="FOSS4G-E 2017 />
+	      </a>
+	    </center>
+	  </div>
+
+	  <div class="col-lg-12 col-sm-12 col-xs-6">
+	    <center>
+	      <a href="http://www.foss4g-asia.org/2018/" class="unca" target="_blank">
+               <img src="http://www.foss4g-asia.org/2018/wp-content/uploads/2017/12/LOGO_FOSS-4G_2018-300x271.png" width="200" />
+              </a>
+	    </center>
+	  </div>
+          -->
+
+	  <div class="col-lg-12 col-sm-12 col-xs-6">
+	    <center>
+	      <a href="http://2021.foss4g.org" class="unca" target="_blank">
+               <img src="https://2021.foss4g.org/images/logo_horizontal_b.svg" width="200" />
+              </a>
+	    </center>
+	  </div>
+	  <!-- <div class="col-lg-12 col-sm-12 col-xs-12">
+	    <center>
+	      <a href="#" class="#" target="_blank"></a>
+	    </center>
+	  </div> -->
+	  <center>
+	    <a href="/new/ZOO-Project/ZOO-Events" class="btn btn-warning btn-lg btnf mt">All events</a>	    
+	  </center>
+	</div>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="cdts">
+    <div class="container text-center">
+      <p> © Copyright 2009 - 2021 - <a class="ext-link" href="http://www.zoo-project.org"><i class="icon-zoo-logo"></i> ZOO Project</a> - All Rights Reserved.</p> 
+    </div>
+  </div>
+	
+</div>
+	<!-- /container -->
+
+[_script_]
+</body>
+</html>

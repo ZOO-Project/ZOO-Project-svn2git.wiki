@@ -1,0 +1,5 @@
+= Related links =
+
+[[Image(http://zoo-project.org/img/ogclogo.png,link=http://www.opengeospatial.org/, center,title="OSGeo")]]
+[[Image(http://zoo-project.org/img/osgeologo.png,link=http://www.osgeo.org/, center, title="OGC")]]
+[[Image(http://wiki.osgeo.org/images/a/a0/Foss4g2016_logo_150x45.png,link=http://2016.foss4g.org/, center, title="FOSS4G")]]

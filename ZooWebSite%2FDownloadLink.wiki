@@ -1,0 +1,5 @@
+{{{
+#!html
+        <a href="http://zoo-project.org/trac/wiki/Downloads"><h1>Download now !</h1>
+        <p class="version">ZOO Version 1.5.0</p></a>
+}}}

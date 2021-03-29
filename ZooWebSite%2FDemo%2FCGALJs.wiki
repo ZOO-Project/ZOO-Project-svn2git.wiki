@@ -1,0 +1,14 @@
+{{{
+#!html
+<!-- Add this in your header -->
+
+  <link href="/zoo-demo/css/jquery-ui-1.8.custom.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="/ZOODEMOREP/spatialtools_files/style_002.css" type="text/css" />
+  <link href="/ZOODEMOREP/spatialtools_files/style.css" type="text/css" rel="stylesheet " />
+  <script type="text/javascript" src="/openlayers/OpenLayers.js"></script>
+  <script src="http://www.openstreetmap.org/openlayers/OpenStreetMap.js"></script>
+  <script  type="text/javascript" src="/trac/raw-attachment/wiki/ZooWebSite/Demo/CGALJs/cgal-demo2014.js"></script>
+  <style>
+   #map{ width: 98%; margin-left: 1%;}
+  </style>
+}}}

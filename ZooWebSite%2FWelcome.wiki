@@ -1,0 +1,57 @@
+
+= Welcome to the ZOO-Project  =
+
+ZOO-Project is a WPS (Web Processing Service) open source project released under a [http://zoo-project.org/site/ZooWebSite/ZooKernel/Download#ZOOKernelMITX-11License MIT/X-11] style license . It provides an OGC WPS compliant  developer-friendly framework to create and chain WPS Web services. ZOO-Project is made of three parts:
+
+    * [http://zoo-project.org/site/ZooWebSite/ZooKernel ZOO-Kernel] : A powerful server-side C Kernel which makes it possible to manage and chain Web services coded in different programming languages.
+    * [http://zoo-project.org/site/ZooWebSite/ZooServices/Introduction ZOO-Services] : A growing suite of example Web services based on various Open Source libraries. (get inspired !)
+    * [http://zoo-project.org/site/ZooWebSite/ZOOAPI/Introduction ZOO-API] : A server-side !JavaScript API able to call and chain the ZOO-Services, which makes the development and chaining processes easier.
+
+= ZOO-Project at a glance =
+
+{{{
+#!html
+
+<dl id="imap">
+<dd id="zoo-services-introduction"><a id="zoo-services" title="" href="http://zoo-project.org/site/ZooWebSite/ZooServices/Introduction"><span> ZOO-Services Introduction</span></a></dd>
+<dd id="zoo-services-examples"><a id="zoo-serv-examples" title="" href="http://zoo-project.org/site/ZooWebSite/ZooServices"><span>Example ZOO-Services</span></a></dd>
+<dd id="zoo-zcfg-reference"><a id="zcfg-reference" title="" href="http://zoo-project.org/trac/wiki/ZooWebSite/ZooServices/ZCFGReference"><span>ZCFG Reference</span></a></dd>
+<dd id="zoo-api-introduction"><a id="api-introduction" title="" href="http://zoo-project.org/trac/wiki/ZooWebSite/ZOOAPI/Introduction#ZOOAPIDescription"><span>ZOO-API introduction</span></a></dd>
+<dd id="zoo-api-examples"><a id="api-examples" title="" href="http://zoo-project.org/trac/wiki/ZooWebSite/ZOOAPI/Examples#ZOOAPIExamples"><span>ZOO-API examples</span></a></dd>
+<dd id="zoo-api-classes"><a id="api-classes" title="" href="http://zoo-project.org/trac/wiki/ZooWebSite/ZOOAPI/Classes#ZOOAPIClasses"><span>ZOO-API classes</span></a></dd>
+<dd id="zoo-kernel-main"><a id="zoo-kernel" title="" href="http://zoo-project.org/trac/wiki/ZooWebSite/ZooKernel"><span>ZOO-Kernel introduction</span></a></dd>
+</dl>
+}}}
+
+
+= Powerful ZOO-Kernel, that makes coffee =
+
+ZOO-Project is based on a 'WPS Service Kernel' which constitutes the ZOO's core system (aka ZOO-Kernel). The latter is able to load dynamic libraries and to handle them as on-demand Web services. The [http://zoo-project.org/site/ZooWebSite/ZooKernel/Introduction ZOO-Kernel] is written in C language, but supports several common programming languages in order to connect to numerous libraries and above all to simplify the Web service end-developer's job. 
+
+= Use the ZOO-Services and make your own = 
+
+A [http://zoo-project.org/site/ZooWebSite/ZooServices/Introduction ZOO-Service] is a link composed of a metadata file ([wiki:ZooWebSite/ZooServices/ZCFGReference .zcfg]) and the code for the corresponding implementation. The metadata file describes all the available functions which can be called using a WPS Exec Request, as well as the desired input/output. Services contain the algorithms and functions, and can now be implemented in C/C++, Fortran, Java, Python, PHP, Perl and !JavaScript. 
+
+= Easy implementation with the ZOO-API =
+
+The [http://zoo-project.org/site/ZooWebSite/ZOOAPI/Introduction ZOO-API] is a simple and concise !JavaScript library designed to call and chain the ZOO-Services easily, and adds the capability to define logic in the chaining of your ZOO-Services. 
+
+= News =
+
+{{{
+#!html
+<center>
+<table style="max-width:75%;margin:0 auto;">
+<tr>
+<td>
+<h1 style="margin:0 auto 0 auto;color:skyblue;font-size:4em;max-width:90%;text-align:center;">Meet ZOO at FOSS4G 2016</h1>
+</td>
+<td>
+<a href='http://2016.foss4g.org' target='_blank'>
+ <img src="http://wiki.osgeo.org/images/f/ff/Foss4g2016_logo_squared.png" width="200" height="200" alt="FOSS4G 2016 logo" />
+<a>
+</td>
+</tr>
+</table>
+</center>
+}}}

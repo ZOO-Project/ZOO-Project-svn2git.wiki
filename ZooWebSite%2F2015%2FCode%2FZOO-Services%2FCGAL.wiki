@@ -1,0 +1,54 @@
+{{{
+#!html
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><img src="/img/zoo-cgal.png" class="img-responsive circ"/></span>
+    </div>
+    <div class="col-xs-12 col-sm-10 col-lg-10 text-center">	
+      <h1 class="section-heading">CGAL based WPS</h1>
+      <h2 class="sub-heading">Perform computational geometry on the web</h2>
+      <div class="well well well-heading">
+	<p class="intnp"><b>GDAL</b> based ZOO Services allow to run the <a href="http://www.cgal.org/" target="_blank"><b>Computational Geometry Algorithms Library</b></a> algorithms as <b>WPS</b>.</p>
+<p class="intnp">Visit the <a href="http://www.cgal.org/" target="_blank"><i class="fa fa-external-link-square"></i> CGAL</a> official website for more information.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bblocks">
+ <div class="container">
+  <div class="row zserv">
+   <div class="col-md-12 text-center">
+      <h2>Available services</h2>
+      
+     </div>
+   </div>
+</div>
+</div>
+</div>
+
+<div class="dblock">
+  <div class="container">
+    <div class="col-lg-12 text-center">
+      GetCapabilities CGAL
+    </div>
+    
+  </div>
+</div>
+
+
+
+
+
+<div class="dblock lig">
+  <div class="container">
+    <div class="col-lg-12 text-center">
+      <h1 class="content-heading">Resources</h1>
+    </div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center"></div>
+    <div class="col-xs-12 col-sm-8 col-lg-8 text-center">
+    </div>
+  </div>
+</div>
+}}}

@@ -1,0 +1,40 @@
+{{{
+#!html
+<style>
+.zooform{margin:0 auto;width:80%;background: #ee920c;
+filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#ee920c', endColorstr='#ffcd0b'); 
+background:-webkit-gradient(linear, left top, left bottom, from(#ee920c), to(#ffcd0b));
+background:-moz-linear-gradient(top,  #ee920c,  #ffcd0b);
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	border:0;
+}
+</style>
+<script type="text/javascript" src="/openlayers/OpenLayers.js" xml:space="preserve"></script>
+<script type="text/javascript" src="/swfupload-dist/swfupload.js"></script>
+<script type="text/javascript" src="/js/swfupload.queue.js"></script>
+<script type="text/javascript" src="/js/swfupload.speed.js"></script>
+<script type="text/javascript" src="/js/handlers.js"></script>
+<script type="text/javascript">
+
+function runExportDocument(){
+		var request = new OpenLayers.Request.XMLHttpRequest();
+		var url="/zoo/?Service=WPS&Request=Execute&Version=1.0.0&Identifier=OdtConverter&DataInputs=InputDoc=";
+		url+=document.getElementById("txtFileName").value;
+		url+=";OutputDoc="+document.getElementById("txtFileName").value.replace(".odt","."+document.getElementById("format").options[document.getElementById("format").selectedIndex].value);
+		url+="&RawDataOutput=OutputedDocument";
+		request.open('GET',url,true);
+		request.onreadystatechange = function() {
+			document.getElementById("uloading").style.display="none";
+			document.getElementById("newdoc").innerHTML=request.responseText;
+			document.getElementById("newdoc").href="/ms_tmp/"+request.responseText;
+			document.getElementById("newdoc").style.display="block";
+		document.getElementById("uloading").style.display="none";
+		}
+		document.getElementById("uloading").style.display="block";
+		request.send();
+	}
+
+</script>
+}}}

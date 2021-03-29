@@ -1,0 +1,124 @@
+{{{
+#!html
+<script type="text/javascript" src="../swfupload-dist/swfupload.js"></script>
+<script type="text/javascript" src="js/swfupload.queue.js"></script>
+<script type="text/javascript" src="js/swfupload.speed.js"></script>
+<script type="text/javascript" src="js/handlers.js"></script>
+
+  <h1 class="title">ZOO Demo: odt converter</h1>
+  <form id="form1" action="index.php" method="post" enctype="multipart/form-data">
+   <table class="docConverter">
+    <tr>
+     <td valign="top">
+      <p>Browse and upload an .odt document:</p>
+      <div>
+       <div style="display:none">
+        <input type="file" name="Filedata" id="Filedata" />
+       </div>
+      </div>
+     </td>
+     <td>
+      <input type="text" class="qrinput" disabled="true" id="txtFileName" />
+      <span id="spanButtonPlaceHolder"></span>
+      <div style="display:none" id="ustatus">
+       <p><span id="tdPercentUploaded"></span></p>
+       <p>Size Uploaded <span id="tdSizeUploaded"></span></p>
+      </div>
+     </td>
+    </tr>
+    <tr>
+     <td valign="top"><p>Select an outout format:</p></td>
+     <td>
+      <div id="runProcess" >
+       <select class="select" id="format" disable="true">
+        <option value='doc'>.doc</option>
+        <option value='rtf'>.rtf</option>
+        <option value='pdf'>.pdf</option>
+       </select>
+      </div>
+     </td>
+    </tr>
+    <tr>
+     <td valign="top"><p>Download your new document:</p><p id="uloading" style="display: none">Loading, please wait ...</p></td>
+     <td>
+      <p><input onclick="try{runExportDocument();}catch(e){}" id="QROK" disable="true" type="buton" value="OK" class="qrOK" />&#160;&#160;<a style="display:none" href="#" id="newdoc">test.pdf (9ko)</a></p>
+     </td>
+    </tr>
+   </table>
+  </form>
+
+ <script>
+  $(document).ready(function(){
+  $("select, input:checkbox, input:radio, input:file").uniform();
+ </script>
+
+  <h2>Description</h2>
+  <p>The ZOO Doc converter demo is using OpenOffice Server to convert .odt documents on the fly.</p> 
+
+<script type="text/javascript">
+var settings = {
+  flash_url : "../swfupload-dist/swfupload.swf",
+  upload_url: "upload.php",
+  file_size_limit : "4 MB",
+  file_types : "*.odt",
+  file_types_description : "OpenOffice Document Text (.odt)",
+  file_upload_limit : 100,
+  file_queue_limit : 0,
+  debug: false,
+  // Button settings
+  button_image_url: "images/XPButtonUploadText_61x22.png",
+  button_width: "61",
+  button_height: "22",
+  button_placeholder_id: "spanButtonPlaceHolder",
+  // File input
+  file_post_name: "Filedata",
+
+  moving_average_history_size: 40,
+
+  // The event handler functions are defined in handlers.js
+  file_queued_handler : fileQueued,
+  file_dialog_complete_handler: fileDialogComplete,
+  upload_start_handler : uploadStart,
+  upload_progress_handler : uploadProgress,
+  upload_success_handler : uploadSuccess,
+  upload_complete_handler : uploadComplete,
+
+  custom_settings : {
+    tdFilesQueued : document.getElementById("tdFilesQueued"),
+    tdFilesUploaded : document.getElementById("tdFilesUploaded"),
+    tdErrors : document.getElementById("tdErrors"),
+    tdCurrentSpeed : document.getElementById("tdCurrentSpeed"),
+    tdAverageSpeed : document.getElementById("tdAverageSpeed"),
+    tdMovingAverageSpeed : document.getElementById("tdMovingAverageSpeed"),
+    tdTimeRemaining : document.getElementById("tdTimeRemaining"),
+    tdTimeElapsed : document.getElementById("tdTimeElapsed"),
+    tdPercentUploaded : document.getElementById("tdPercentUploaded"),
+    tdSizeUploaded : document.getElementById("tdSizeUploaded"),
+    tdProgressEventCount : document.getElementById("tdProgressEventCount")
+  }
+};
+
+var swfu = new SWFUpload(settings);
+</script>
+
+<h1 class="title">ZOO Demo: QR Creator</h1>
+
+<table class="docConverter">
+<tr>
+<td valign="top"><p>Enter any valid URL:</td>
+<td><input class='qrinput' id="qrinput" type='text' /><br /></td>
+</tr>
+<tr>
+<td valign="top"><p>Get new QR code:</p></td>
+<td><input type="buton" value="OK" class="qrOK" onclick="document.getElementById('qr_output').src='http://zoo-project.org/zoosoo/?request=Execute&service=WPS&version=1.0.0&Identifier=QREncode&DataInputs=Text='+document.getElementById('qrinput').value+'&RawDataOutput=QR';" /></td>
+ </tr>
+<tr>
+<td colspan="2">
+<center><img id="qr_output" src="http://zoo-project.org/zoosoo/?request=Execute&service=WPS&version=1.0.0&Identifier=QREncode&DataInputs=Text=http://zoo-project.org/&RawDataOutput=QR" /></center>
+</td>
+</tr>
+</table>
+
+<h2>Description</h2>
+<p>The ZOO QR Creator demo is using the ZOO QR service to create QR codes dynamically.</p>
+}}}

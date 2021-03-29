@@ -1,0 +1,32 @@
+= ZOO Kernel Download =
+
+ZOO Kernel is open source software available under the terms of the [/../site/ZooWebSite/ZooKernel/Download#ZOOKernelMITX-11License MIT/X-11 License]. Please see details of the ZOO Kernel license at the bottom of this page. Source code can be compliled under Linux, Mac and Windows platforms. The latest ZOO Kernel version is ZOO Kernel 1.0.
+
+= Download ZOO Kernel source code =
+
+[http://www.zoo-project.org/dl/ZOO-Kernel-1.0.tar.bz2 ZOO-Kernel-1.0.tar.bz2] / [http://www.zoo-project.org/dl/ZOO-Kernel-1.0.zip ZOO-Kernel-1.0.zip]
+
+Or get the source code on SVN :
+
+{{{
+#!sh
+svn checkout http://svn.zoo-project.org/svn/trunk zoo
+}}}
+
+For registred developers, you can use SSH or HTTPS protocol. Information on how to setup your https account can be found [http://zoo-project.org/trac/wiki/ZooDevDocumentation here]. For those using SSH, as the server waiting incoming SSH connexions on the 1046 port, you'll have to edit your {{{~/.subversion/config}}} file to add a tunnel. Let us name it as {{{zoossh}}}, you can then use the following command :
+
+{{{
+#!sh
+# sed "s:\[tunnels\]:\[tunnels\]\nzoossh = /usr/bin/ssh -p 1046:g" -i ~/.subversion/config
+# svn co svn+zoossh://svn.zoo-project.org/var/svn/repos/trunk zoo-project
+}}}
+
+= ZOO Kernel MIT/X-11 License =
+
+Copyright © 2010-2011 !GeoLabs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

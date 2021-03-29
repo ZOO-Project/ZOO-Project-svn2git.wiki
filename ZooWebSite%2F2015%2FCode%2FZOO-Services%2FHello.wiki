@@ -1,0 +1,157 @@
+{{{
+#!html
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><i class="fa fa-smile-o bfs"></i></span>
+    </div>
+    <div class="col-xs-12 col-sm-10 col-lg-10 text-center">	
+      <h1 class="section-heading">Hello Worlds</h1>
+      <h2 class="sub-heading">Say hello in WPS !</h2>
+      <div class="well well well-heading">
+	<p class="intnp">The ZOO Services <b>Hello Worlds</b> aims at helping you get started in the creation of new <b>WPS</b>.</p>
+<p class="intnp">Use the language of your choice to say hello and much more.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="bblockb">
+  <h1 class="section-heading-w">Hello world</h1>
+  <div class="container">
+	<div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 bhoechie-tab-container mbp">
+            <div class="col-lg-2 col-md-2 col-sm-2 col-xs-2 bhoechie-tab-menu">
+              <div class="list-group">
+		                
+                <a href="#" class="list-group-item list-group-item2 active text-center">
+		<img src="/img/zoo-monkey.png" class="img-responsive circb center-block mb" width="32" height="32"/>JavaScript
+                </a>
+		                <a href="#" class="list-group-item list-group-item2 text-center">
+                  <img src="/img/zoo-snake.png" class="img-responsive circb center-block mb" width="32" height="32"/>Python
+</a>
+
+                <a href="#" class="list-group-item list-group-item2 text-center">
+                 	    <img src="/img/zoo-java.png" class="img-responsive circb center-block mb" width="32" height="32"/>Java
+                </a>
+                <a href="#" class="list-group-item list-group-item2 text-center">
+                 	    <img src="/img/zoo-elephant.png" class="img-responsive circb center-block mb" width="32" height="32"/>PHP
+                </a>
+                <a href="#" class="list-group-item list-group-item2 text-center">
+                 	    <img src="/img/zoo-camel.png" class="img-responsive circb center-block mb" width="32" height="32"/>Perl
+                </a>
+                <a href="#" class="list-group-item list-group-item2 text-center">
+                 	    <img src="/img/zoo-ruby.png" class="img-responsive circb center-block mb" width="32" height="32"/>Ruby
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-10 col-md-10 col-sm-10 col-xs-10 bhoechie-tab">
+         <!-- JS section -->
+                <div class="bhoechie-tab-content active">
+                    <center>
+		  <h3>JavaScript</h3>
+<pre class="language-javascript">
+<code>function hellojs(conf,inputs,outputs){
+  outputs["result"]["value"]="Hello "+inputs["S"]["value"]+" from the JS World !";
+  //SERVICE_SUCEEDED
+  return Array(3,outputs);
+}</code>
+</pre>
+                    </center>
+                </div>
+		
+                <!-- Python section -->
+                <div class="bhoechie-tab-content">
+                    <center>
+		  <h3>Python</h3>
+<pre class="language-python">
+<code>import zoo
+def HelloPy(conf,inputs,outputs):
+    outputs["Result"]["value"]="Hello "+inputs["a"]["value"]+" from Python World !"
+    return zoo.SERVICE_SUCCEEDED
+</code>
+</pre>
+                    </center>
+                </div>
+
+
+<!--Java section -->
+                <div class="bhoechie-tab-content">
+                    <center>
+<h3>Java</h3>
+<pre class="language-java">
+<code>import java.lang.*;
+import java.util.*;
+	public class HelloJava {
+	    public static int HelloWorldJava(HashMap conf,HashMap inputs, HashMap outputs) {
+	        HashMap tmp=(HashMap)(inputs.get("S"));
+	        String v=tmp.get("value").toString();
+	        HashMap hm1 = (HashMap)(outputs.get("Result"));
+	        hm1.put("value",ZOO._("Hello "+v+" from JAVA World !!"));
+	        return ZOO.SERVICE_SUCCEEDED;
+	    }
+	}
+</code>
+</pre>
+                    </center>
+                </div>
+
+<!--PHP section -->
+                <div class="bhoechie-tab-content">
+                    <center>
+<h3>PHP</h3>
+<pre class="language-php">
+<code>function HelloPHP(&$main_conf,&$inputs,&$outputs){
+	  $tmp="Hello ".$inputs["S"]["value"]." from the PHP world !!";
+	  $outputs["Result"]["value"]=zoo_Translate($tmp);
+	  zoo_UpdateStatus($main_conf,"Final step",99);
+	  return zoo_SERVICE_SUCCEEDED();
+	}
+</code>
+</pre>
+                    </center>
+                </div>
+
+<!--Perl section -->
+                <div class="bhoechie-tab-content">
+                    <center>
+<h3>Perl</h3>
+<pre class="language-perl">
+<code>sub HelloPL {
+my ($main_conf,$real_inputs,$real_outputs) = @_;
+$real_outputs->{"Result"}->{"value"}=$real_inputs->{"a"}->{"value"};
+return 3;
+}
+</code>
+</pre>
+                    </center>
+                </div>
+
+<!--Ruby section -->
+                <div class="bhoechie-tab-content">
+                    <center>
+<h3>Ruby</h3>
+<pre class="language-ruby">
+<code>def helloRuby(conf,inputs,outputs)
+  a=Zoo::Translate("Hello")
+  b=Zoo::Translate("from the ruby world !")
+  outputs["Result"]["value"]=Zoo::Translate("#{a} #{inputs["s"]["value"]} #{b}")
+  return Zoo::SERVICE_SUCCEEDED
+end
+</code>
+</pre>
+                    </center>
+                </div>
+
+            </div>
+        </div>
+  </div>
+
+
+</div>
+ </div>
+
+
+
+}}}

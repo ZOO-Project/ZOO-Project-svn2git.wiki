@@ -1,0 +1,58 @@
+= ZOO !MapServer WFS-T Support using OGR =
+
+{{{
+#!html
+	<div class="fg-toolbar ui-widget-header ui-corner-all ui-helper-clearfix">
+	<div class="fg-buttonset fg-buttonset-single">
+			<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all ui-state-active" title="Pan" name="pan"	onclick="toggleControl(this);"><span class="ui-icon pan"></span>Pan</a>
+			<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Zoom In" name="zoomin" onclick="toggleControl(this);"><span class="ui-icon zoom_in"></span> Zoom in</a>
+			<!-- <a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Full Extent" name="zoomin" onclick="toggleControl(this);"><span class="ui-icon fullextent"></span> Full extent</a> -->
+			<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Zoom Out" name="zoomout" onclick="toggleControl(this);"><span class="ui-icon zoom_out"></span> Zoom out</a>
+			<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Select" name="select" onclick="previousMode='NONE';editMode='Update';toggleControl(this);"><span class="ui-icon select"></span>Select</a>
+			<!-- <a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Create point" name="createpoint" onclick="toggleControl(this);"><span class="ui-icon createpoint"></span>Create point</a>-->
+			<!--<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Create line" name="createline" onclick="toggleControl(this);"><span class="ui-icon createline"></span>Create line</a>-->
+			<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Create polygon" name="createpolygon" onclick="try{modify.unselectFeature(editable.features[0]);}catch(e){};modify=new OpenLayers.Control.ModifyFeature(editable);map.addControl(modify);previousMode='NONE';editMode='Insert';mapControls.select=modify;toggleControl(this);"><span class="ui-icon createpolygon"></span>Create polygon</a>
+			<a href="#ZOOMapServerWFS-TSupportusingOGR" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all zoo-action" title="Delete geometry" name="delete" onclick="previousMode=editMode;editMode='Delete';saveWFSTEdit();"><span class="ui-icon delete"></span>Delete geometry</a>
+</div>
+</div>
+
+<div id="map" style="width:100%;border:0;"></div>
+
+<div id="dialog" title="Feature Attributes">
+ <ul class="inputf">
+  <li><label>ID:</label><input type="text" id="l_osm_id" /></li>
+  <li><label>Name:</label><input type="text" id="l_name" /></li>
+  <li><label>Type:</label><input type="text" id="l_type" /></li>
+  <li>
+     <input type="submit" id="save" value="Save"  onclick="saveWFSTEdit();"/>
+  </li>
+ </ul>
+</div>
+
+<script type="text/javascript">try{init();}catch(e){}</script>
+}}}
+
+== ZOO !MapServer WFS-T Support user guide ==
+
+ * Adding new feature
+   * Click on "Create polygon" button on the upper toolbar,
+   * Draw your polygon, double-click to finalise drawing and add the feature,
+   * Edit feature attributes fields using the window form,
+   * Clik on "Save" button at the end of the form to insert your new feature.
+ * Editing a feature :
+   * Click on the "Select" button on the upper toolbar,
+   * Select a feature by clicking on a displayed geometry,
+   * Update informations : attributes and/or geometry,
+   * Click on the "Save" button at the bottom of the editing window to validate and save your modifications, or close the window to cancel your edition.
+ * Deleting feature :
+   * Click on the select tool,
+   * Select a feature by clicking on a displayed geometry,
+   * Click on the delete tool.
+
+== Description ==
+
+ZOO WFS-T Service use !MapScript C API and OGR library to insert, update or delete features from a !MapServer layer using OGR conncection type.
+
+== Data Sources ==
+
+ * Local !ShapeFile

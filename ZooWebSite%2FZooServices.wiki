@@ -1,0 +1,13 @@
+= ZOO Services =
+
+A ZOO Service is a couple composed of:
+
+    * The code you want to turn into a standard-compliant WPS
+    * A configuration file (.zcfg) which describes this Web service
+
+'''Read the [http://zoo-project.org/docs/services/index.html ZOO Services documentation]'''
+
+'''Read the [http://zoo-project.org/docs/services/zcfg-reference.html .zcfg Reference]'''
+
+'''Check the [http://zoo-project.org/trac/browser/branches/branch-1.2/zoo-services ZOO Services source code]'''
+

@@ -1,0 +1,42 @@
+= ZOO elevation profile demo =
+
+{{{
+#!html
+<div class="fg-toolbar ui-widget-header ui-corner-all ui-helper-clearfix">
+<div class="fg-buttonset fg-buttonset-single ui-corner-all">
+<a href="#ZOOelevationprofiledemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all ui-state-active" title="Pan" name="pan"	onclick="toggleControl(this);"><span class="ui-icon pan"></span>Pan</a>
+<a href="#ZOOelevationprofiledemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Zoom In" name="zoomin" onclick="toggleControl(this);"><span class="ui-icon zoom_in"></span> Zoom in</a>
+<a href="#ZOOelevationprofiledemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Zoom Out" name="zoomout" onclick="toggleControl(this);"><span class="ui-icon zoom_out"></span> Zoom out</a>
+<a href="#ZOOelevationprofiledemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Create Line" name="line" onclick="toggleControl(this);"><span class="ui-icon createprofile"></span>Create profile</a>
+<!--
+<a href="#ZOOelevationprofiledemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Delete Line" name="deleteprofile" onclick="restart();"><span class="ui-icon deleteprofile"></span>Delete profile</a>
+-->
+</div>	
+</div>
+
+<div id="map" style="width:100%;border:0;"></div>
+<div id="dialog" title="Altitude profile"> <div style=" width: 250px; height: 200px;display:none" id="chart_container"></div></div>
+
+}}}
+
+== Profile tool demo userguide==
+
+* Zoom somewhere on the DEM layer
+
+* Draw a line and double clik to validate it
+
+* Close the window to create a new path
+
+== Description ==
+
+The ZOO profile tool demo is based one !GdalExtractProfile ZOO Service to extract the 'z' values according to the created line-string. The code used to implement such a ZOO Service is available [browser:trunk/zoo-project/zoo-services/gdal/profile here].
+
+== Data sources ==
+
+ * Blue Marble WMS hosted by Integrated CEOS European Data Server
+ * GTOPO 30 DEM WMS
+
+{{{
+#!html
+<script type="text/javascript">initMap();</script>
+}}}

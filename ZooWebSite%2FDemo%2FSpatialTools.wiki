@@ -1,0 +1,52 @@
+= ZOO spatial tools demo =
+
+{{{
+#!html
+
+   <div class="fg-toolbar ui-widget-header ui-corner-all ui-helper-clearfix">
+    <div class="fg-buttonset fg-buttonset-single">
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all ui-state-active" title="Pan / Select" name="pan" id="zoo_pan" onclick="toggleControl(this);"><span class="ui-icon pan"></span>Pan</a>
+     <a href="javascript: void map.zoomIn();" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Zoom In" name="zoomin" onclick="toggleControl(this);"><span class="ui-icon zoom_in"></span> Zoom in</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all" title="Zoom Out" name="zoomout" onclick="javascript: void map.zoomOut()"><span class="ui-icon zoom_out"></span> Zoom out</a>
+ <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all refresh1" title="Refresh" name="refresh" onclick="restartDisplay();"><span class="ui-icon refresh"></span> Refresh</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all single-process process" title="Buffer" name="buffer" onclick="singleProcessing('Buffer');"><span class="ui-icon buffer"></span>Buffer</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all single-process process" title="Centroid" name="Centroid" onclick="singleProcessing('Centroid');"><span class="ui-icon centroid"></span>Centroid</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all single-process process" title="ConvexHull" name="convexhull" onclick="singleProcessing('ConvexHull');"><span class="ui-icon convexhull"></span>Convex hull</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all single-process process" title="Boundary" name="boundary" onclick="singleProcessing('Boundary');"><span class="ui-icon boundary"></span>Boundary</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all single-process process" title="Simplify" name="simplify" onclick="singleProcessing('Simplify');"><span class="ui-icon simplify"></span>Simplify</a>
+
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all multi-process process" title="Union" name="Union" onclick="multiProcessing('Union');"><span class="ui-icon union"></span>Union</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all multi-process process" title="Intersection" name="intersection" onclick="multiProcessing('Intersection');"><span class="ui-icon in intersection"></span>Intersection</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all multi-process process" title="SymDifference" name="symdifference" onclick="multiProcessing('SymDifference');"><span class="ui-icon symdifference"></span>SymDifference</a>
+     <a href="#ZOOspatialtoolsdemo" class="fg-button ui-state-default fg-button-icon-solo ui-corner-all multi-process process" title="Difference" name="difference" onclick="multiProcessing('Difference');"><span class="ui-icon difference"></span>Difference</a>
+    </div>	
+   </div>
+
+   <div id="map" style="width:100%;border:0;"></div>
+
+<script type="text/javascript">init();</script>
+}}}
+
+== ZOO spatial tools demo userguide ==
+
+* Select a state polygon by clicking on it (it will appear in blue color after a few seconds)
+
+* Launch a single geometry process by clicking on the corresponding button (the result will be display in orange color)
+
+* Select another state polygon by clicking on it (it will appear in blue color after a few seconds)
+
+*  Launch a multiple geometry process by clicking on the corresponding button (the result will be display in blue color)
+
+== Description ==
+
+The ZOO spatial tools demo is based on the Spatial Tools ZOO !ServicesProvider. You can consult the [/../site/ZooDocumentation#Workshop WorkShop] to get more information on how it can be built. The code is available in C and Python language
+
+* C version: http://zoo-project.org/trac/browser/trunk/zoo-services/ogr/base-vect-ops
+
+* Python version: http://zoo-project.org/trac/browser/trunk/zoo-services/ogr/base-vect-ops-py
+
+== Data Sources ==
+
+* !OpenLayers !MetaCarta WMS
+
+* TOPP United States WMS / WFS

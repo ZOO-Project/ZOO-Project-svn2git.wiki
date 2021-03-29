@@ -1,0 +1,33 @@
+= ZOO Identity =
+
+Please use the following material to present, cite or link to ZOO-Project. 
+
+
+== ZOO-Project Web-badge ==
+
+[[Image(http://zoo-project.org/trac/raw-attachment/wiki/ZooWebSite/Identity/zoo-project-icon.png, nolink, alt=ZOO Icon, title=ZOO Icon)]]
+
+{{{
+#!text/html
+<a href="http://www.zoo-project.org" title="ZOO-Project">
+<img src="http://zoo-project.org/trac/attachment/wiki/ZooWebSite/Identity/zoo-project-icon.png" alt="ZOO-Project Icon" title="ZOO-Project">
+</a>
+}}} 
+
+
+== ZOO-Project Logo Text ==
+
+[[Image(http://zoo-project.org/trac/raw-attachment/wiki/ZooWebSite/Identity/zoo-project-logotext-150x50-80dpi.png, nolink, alt=ZOO Logo Text, title=ZOO Logo Text)]]
+
+[[Image(http://zoo-project.org/trac/raw-attachment/wiki/ZooWebSite/Identity/zoo-project-logotext-400x150-200dpi.png, nolink, alt=ZOO Logo Text, title=ZOO Logo Text)]]
+
+
+== ZOO-Project Logotype ==
+
+[[Image(http://zoo-project.org/trac/raw-attachment/wiki/ZooWebSite/Identity/zoo-project-logotype-600x200-300dpi.png, nolink, alt=ZOO Logotype, title=ZOO Logotype)]]
+
+[[Image(http://zoo-project.org/trac/raw-attachment/wiki/ZooWebSite/Identity/zoo-project-logotype-1000x400-300dpi.png, nolink, alt=ZOO Logotype, title=ZOO Logotype)]]
+
+
+
+

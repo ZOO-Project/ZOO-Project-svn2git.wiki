@@ -1,0 +1,28 @@
+= ZOO CGAL demo =
+
+{{{
+#!html
+
+<div style="margin-left:1%;">
+<div id="map" style="width:100%"></div>
+</div>
+<input type="button" onclick="cgalProcessing('voronoi');" value="Voronoi"/>
+<input type="button" onclick="cgalProcessing('Delaunay');" value="Delaunay"/>
+<script type="text/javascript">try{init();}catch(e){}</script>
+}}}
+
+== ZOO CGAL demo userguide ==
+
+ * Press the Vornoi / Delaunay button at the bottom of the map to get the Vornoï diagram / Delaunay triangulation displayed.
+
+== Description ==
+
+The ZOO CGAL Voronoï demo is based on the CGAL !ServicesProvider. The code is available in C language.
+
+* C version: http://zoo-project.org/trac/browser/trunk/zoo-services/cgal/
+
+== Data Sources ==
+
+* Mapnik tiles server
+
+* Paris Subway Dataset extracted from OSM.

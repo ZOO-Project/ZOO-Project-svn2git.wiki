@@ -1,0 +1,60 @@
+= Join the ZOO Tribe ! =
+
+The ZOO Tribe is the ZOO Community which gathers a growing number of users and developers distributed worldwide. It is mostly composed of GIS experts, programmers, modelers and researchers who want to build the ZOO ecosystem. The ZOO Tribe is a public and democratic group which is opened to anybody interested in GIS, Open Source, Web Processing Services or related topics.
+
+You can learn more using the following media, please do not hesitate to post ideas, questions and comments at:
+  * ZOO-Discuss mailing list: for general discussions [http://lists.osgeo.org/cgi-bin/mailman/listinfo/zoo-discuss]
+  * ZOO-PSC mailing list: for discussions related to project management [http://lists.osgeo.org/cgi-bin/mailman/listinfo/zoo-discuss]
+  * ZOO IRC Channel: 
+{{{
+#!html
+<a href="irc://irc.freenode.net/zoo-project" target="_blank">#zoo-project@irc.freenode.net</a> | <a href="http://webchat.freenode.net/">WebIRC</a> (channel: zoo-project)
+}}} 
+  * ZOO IRC logs ([/../irc/?C=M;O=D IRC logs]).
+
+  * ZOO Twitter: [http://www.twitter.com/ZOO_Project http://www.twitter.com/ZOO_Project]
+  * ZOO Linkedin Group: [http://www.linkedin.com/groups?home=&gid=2532284 http://www.linkedin.com/groups?home=&gid=2532284]
+
+= Get involved in the ZOO =
+
+Several ways to get involved in the ZOO Tribe are proposed to you:
+
+    * Download and use ZOO for your Web GIS projects
+    * Promote ZOO in your community, company, university...
+    * Post new ideas and comments using the contacts section
+    * Take part of the developemnt of new ZOO Services using FOSS4G
+    * Bring a new code and make it become a ZOO Service !
+
+= ZOO Tribal Council (PSC) =
+
+The ZOO Tribal Council (ZTC) is the ZOO Project Steering Comitee, which manages and administers the project which is maintained, improved, and supported by the small but growing developer community. The ZTC is composed of the following people (by alphabetical order):
+
+    * Nicolas BOZON ([http://www.cartogenic.com Cartogenic]), FR
+    * Maria Antonia BROVELLI ([http://www.polimi.it Politecnico di Milano]), IT
+    * Massimiliano CANNATA ([http://www.ist.supsi.ch/ SUPSI]), CH
+    * Gérald FENOY ([http://www.geolabs.fr/ GeoLabs]), FR '''(Chair)'''
+    * Hirofumi HAYASHI ([http://www.apptec.co.jp/ AppTech]), JP
+    * Daniel KASTL ([http://georepublic.de/en/ Georepublic]), DE
+    * Jeff McKENNA ([http://www.gatewaygeomatics.com/ Gateway Geomatics]), CA
+    * Markus NETELER ([http://gis.fem-environment.eu/ Fondazione Edmund Mach]), IT
+    * Venkatesh RAGHAVAN ([http://www.osaka-cu.ac.jp/index-e.html Osaka City University]), JP
+    * Angelos TZOTSOS ([http://users.ntua.gr/tzotsos/ National Technical University of Athens]), GR
+
+=== Past PSC member ===
+
+    * Satoshi SEKIGUCHI ([http://www.aist.go.jp/index_en.html AIST GEO Grid]), JP
+
+= ZOO Developers = 
+
+    * David SAGGIORATO (aka david)
+    * Gérald FENOY (aka djay)
+    * Jeff MCKENNA (aka jmckenna)
+    * Angelos TZOTSOS (aka kalxas)
+    * Luca DELUCCHI (aka lucadelu)
+    * Marco NEGRETTI (aka nmarco)
+    * Nicolas BOZON (aka nbozon)
+    * Markus NETELER (aka neteler)
+    * Knut LANDMARK (aka knut)
+    * René-Luc D'HONT (aka reluc)
+    * Samuel SOUK-ALOUN (aka samsouk)
+    * Trevor CLARKE (aka tclarke)

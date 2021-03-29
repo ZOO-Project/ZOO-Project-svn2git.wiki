@@ -1,0 +1,10 @@
+= Knowledge partners = 
+
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/ocu-logo.png,link=http://www.osaka-cu.ac.jp/index-e.html, center,title="Osaka City University",width=156,height=56)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/gucas-logo.png,link=http://www.gucas.ac.cn/gscasenglish/index.aspx, center,title="Gucas",width=156,height=56)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/polimi-logo.png,link=http://geomatica.como.polimi.it/,center,title="Politecnico di Milano",width=156,height=56)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/fem-logo.png,link=http://www.fondazioneedmundmach.it/,center,title="Fondazione Edmund Mach"width=156,height=56)]]
+[[Image(http://www.zoo-project.org/trac/chrome/site/img/supsi-logo.png,link=http://www.supsi.ch/home.html, center,title="SUPSI",width=156,height=56)]]
+
+
+[/../site/ZooWebSite/BecomeKnowledgePartner Become a knowledge partner]

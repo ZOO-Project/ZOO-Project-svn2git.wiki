@@ -1,0 +1,333 @@
+{{{
+#!html
+<script type="text/javascript" src="/openlayers/OpenLayers.js"></script>
+<script type="text/javascript" src="/zoo-demo/js/jquery.qtip-1.0.0-rc3.min.js"></script>
+
+<script type="text/javascript">
+
+var previousMode='NONE';
+var editMode='NONE';
+var map, layerLS,tselect, editable,efeature,modify,mapControls;
+var MAPFILE='/var/www/localhost/htdocs/ZOODEMOREP/wfs.map';
+var layerNames=['test001'];
+
+OpenLayers.IMAGE_RELOAD_ATTEMPTS = 3;
+
+function init(){
+  map = new OpenLayers.Map('map', { controls:[new OpenLayers.Control.Navigation()]});
+  
+  
+  var saveStrategy = new OpenLayers.Strategy.Save();
+  wfsPolygon = new OpenLayers.Layer.WFS( 
+				 "Editable Features", '/cgi-bin/mapserv.cgi?map='+MAPFILE,
+				 {typename: 'test001'},
+				 { extractAttributes: true,isBaseLayer: true}
+				  );
+  
+  editable = new OpenLayers.Layer.Vector("Selection");
+  
+  map.addLayers([editable,wfsPolygon]);
+  map.zoomToExtent(new OpenLayers.Bounds(2.1822340,41.3932440,2.1822342,41.3932442));
+  
+  tselect=new OpenLayers.Control.SelectFeature(wfsPolygon, {callbacks: {'click':feature_info}})
+  mapControls = {
+    pan: new OpenLayers.Control.Pan({title:"Pan"}),
+    zoomin: new OpenLayers.Control.ZoomBox({title:"Zoom in box", out: false}),
+    zoomout: new OpenLayers.Control.ZoomBox({title:"Zoom out box", out: true}),
+    createpolygon: new OpenLayers.Control.DrawFeature(editable, OpenLayers.Handler.Polygon),
+    select: tselect//new OpenLayers.Control.SelectFeature(wfsPolygon, {callbacks: {'click':feature_info}})
+  };
+
+  mapControls.createpolygon.events.register('featureadded', mapControls.createpolygon,signalFeatureAdded);
+
+  for(var key in mapControls) {
+    control = mapControls[key];
+    map.addControl(control);
+  }
+
+  var history = new OpenLayers.Control.NavigationHistory();
+  map.addControl(history);
+    
+  var btnPrev = new OpenLayers.Control.Panel({
+    div: document.getElementById("btnPrev"), displayClass:"prev"
+    	});
+  var btnNext = new OpenLayers.Control.Panel({
+    div: document.getElementById("btnNext"), displayClass:"next"
+	});
+  
+  map.addControl(btnPrev);
+  btnPrev.addControls([history.previous]);
+  map.addControl(btnNext);
+  
+  btnNext.addControls([history.next]);
+};
+
+function toggleControl(element) {
+  for(key in mapControls) {
+    var control = mapControls[key];
+    if(element.name == key && $(element).is('.ui-state-active')) {
+      if(!$(element).is('.zoo-action'))
+         control.activate();
+      else{
+         if(editMode=='Delete'){
+           try{
+             previousMode=editMode;
+             editMode='Delete';
+             saveWFSTEdit();
+           }catch(e){}
+         }
+      }
+    } else {
+      control.deactivate();
+    }
+  }
+}
+
+function signalFeatureAdded(){
+  try{
+  editMode="Insert";
+  previousMode="Insert";
+  $("#dialog").dialog({
+			autoOpen: false,
+			height:300,
+			width: 300,
+                        close: function(event, ui) { cancelWFSTEdit(); },
+			resizable: false
+  });	
+  $( "#dialog" ).dialog( "open" );
+  var tmp=$( "#dialog" );
+  for(i=0;i<tmp.length;i++)
+     tmp[i].style.display='block';
+  }catch(e){ alert(e);}
+}
+
+function cancelWFSTEdit(){
+  try{modify.unselectFeature(editable.features[0]);}catch(e){}
+  editable.removeFeatures(editable.features);
+  try{
+  for(var i in efeature.attributes){
+       try{
+         document.getElementById("l_"+i).value="";
+       }catch(e){/*alert(i+" "+e);*/}
+  }
+  }catch(e){}
+  modify.deactivate();
+  mapControls.select=tselect;//new OpenLayers.Control.SelectFeature(wfsPolygon, {callbacks: {'click':feature_info}})
+  map.addControl(mapControls.select);
+}
+
+var local_fields=["osm_id","name","type"];
+function getInsertRequest(){
+  query='<wfs:Transaction xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" version="1.0.0" service="WFS"><wfs:Insert><test001>';
+  for(var i=0;i< local_fields.length;i++){
+    try{
+      if(document.getElementById("l_"+local_fields[i]).value!="")
+      query+='<'+local_fields[i]+'>'+document.getElementById("l_"+local_fields[i]).value+'</'+local_fields[i]+'>';
+      document.getElementById("l_"+local_fields[i]).value="";
+    }catch(e){/*alert(i+" "+e);*/}
+  }
+  try{
+    var toto=new OpenLayers.Format.GML();
+    var toto1=toto.buildGeometryNode(editable.features[0].geometry);
+    var str=(new XMLSerializer()).serializeToString(toto1);
+    query+='<msGeometry>'+str+'</msGeometry>';
+  }catch(e){alert(e);}
+  query+='</test001></wfs:Insert></wfs:Transaction>';
+  editMode='NONE';
+  mapControls.select=tselect;//new OpenLayers.Control.SelectFeature(wfsPolygon, {callbacks: {'click':feature_info}});
+  map.addControl(mapControls.select);
+  mapControls.select.activate();
+  return query;
+}
+
+function getUpdateRequest(){
+  query='<wfs:Transaction xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" version="1.0.0" service="WFS"><wfs:Update typeName="test001">';
+  for(var i in efeature.attributes){
+    try{
+      query+='<wfs:Property><wfs:Name>'+i+'</wfs:Name><wfs:Value>'+document.getElementById("l_"+i).value+'</wfs:Value></wfs:Property>';
+    }catch(e){/*alert(i+" "+e);*/}
+  }
+  try{
+    var toto=new OpenLayers.Format.GML();
+    var toto1=toto.buildGeometryNode(editable.features[0].geometry);
+    var str=(new XMLSerializer()).serializeToString(toto1);
+    query+='<wfs:Property><wfs:Name>msGeometry</wfs:Name><wfs:Value>'+str+'</wfs:Value></wfs:Property>';
+  }catch(e){alert(e);}
+  query+='<ogc:Filter><ogc:FeatureId fid="test001.'+efeature.attributes[local_fields[0]]+'" /></ogc:Filter>';
+  query+='</wfs:Update></wfs:Transaction>';
+  return query;
+}
+
+function getDeleteRequest(){
+  query='<wfs:Transaction xmlns:wfs="http://www.opengis.net/wfs" xmlns:ogc="http://www.opengis.net/ogc" version="1.0.0" service="WFS"><wfs:Delete typeName="test001">';
+  query+='<ogc:Filter><ogc:FeatureId fid="test001.'+efeature.attributes[local_fields[0]]+'" /></ogc:Filter>';
+  query+='</wfs:Delete></wfs:Transaction>';
+  return query;
+}
+
+
+function saveWFSTEdit(){
+  query=editMode=='Insert'?getInsertRequest():editMode=='Delete'?getDeleteRequest():getUpdateRequest();
+  var request = new OpenLayers.Request.XMLHttpRequest();
+  request.open('POST','/cgi-bin/proxy-wfst.cgi?map='+MAPFILE+'&url=http://localhost/cgi-bin/zoo_loader.cgi',true);
+  request.setRequestHeader('Content-Type','text/xml');
+  request.onreadystatechange = function() {
+    if(request.readyState == OpenLayers.Request.XMLHttpRequest.DONE) {
+      wfsPolygon.refresh();
+    }
+  }
+  request.send(query);
+  try{
+    $("#dialog").dialog("close");
+    for(var i in efeature.attributes){
+      try{
+        document.getElementById("l_"+i).value="";
+      }catch(e){/*alert(i+" "+e);*/}
+    }
+  }catch(e){}
+  modify.unselectFeature(editable.features[0]);  
+  editable.removeFeatures(editable.features);
+  if(previousMode!='NONE'){
+    editMode=previousMode;
+    previousMode='NONE';
+  }
+  modify.deactivate();
+}
+
+function feature_info(feature) {
+  try{
+  $("#dialog").dialog({
+			autoOpen: false,
+			height:300,
+			width: 300,
+                        close: function(event, ui) { cancelWFSTEdit(); },
+			resizable: false
+  });	
+  $( "#dialog" ).dialog( "open" );
+  var tmp=$( "#dialog" );
+  for(i=0;i<tmp.length;i++)
+     tmp[i].style.display='block';
+  }catch(e){ alert(e);}
+  try{editable.removeFeatures(editable.features);}catch(e){}
+  efeature=feature;
+  editable.addFeatures(feature.clone());
+  modify=new OpenLayers.Control.ModifyFeature(editable);
+  map.addControl(modify);
+  modify.activate();
+  modify.beforeSelectFeature(editable.features[0]);
+  modify.selectFeature(editable.features[0]);
+  for(var i in feature.attributes){
+    try{
+      document.getElementById("l_"+i).value=feature.attributes[i];
+    }catch(e){/*alert(i+" "+e);*/}
+  }
+}
+
+$(function(){
+    $(".fg-button:not(.ui-state-disabled)")
+      .hover(
+	     function(){ 
+	       $(this).addClass("ui-state-hover"); 
+	     },
+	     function(){ 
+	       $(this).removeClass("ui-state-hover"); 
+	     }
+	     )
+      .mousedown(function(){
+	  if(!$(this).is('.zoo-action')){
+	    $(this).parents('.fg-buttonset-single:first').find(".fg-button.ui-state-active").removeClass("ui-state-active");
+	    if( $(this).is('.ui-state-active.fg-button-toggleable, .fg-buttonset-multi .ui-state-active') ){ $(this).removeClass("ui-state-active"); }
+	    else { $(this).addClass("ui-state-active"); }
+	  }
+	})
+      .mouseup(function(){
+	  if(! $(this).is('.fg-button-toggleable, .fg-buttonset-single .fg-button,  .fg-buttonset-multi .fg-button') ){
+	    $(this).removeClass("ui-state-active");
+	  }
+	});
+  });	
+
+$(document).ready(function(){
+
+    $('#btnPrev[title], #btnNext[title], a[title]').qtip({ 
+      style: { 
+	name: 'dark', 
+	    tip: true,
+	    border:{width:2,color:'#fe8701',radius:3},
+	    width:{min:120}
+	}
+      });
+  });
+
+
+</script>
+
+<style >
+.olHandlerBoxZoomBox {
+    border: 3px solid #F60 !important;
+    position: absolute !important;
+    background-color: white !important;
+    opacity: 0.50 !important;
+    font-size: 1px !important;
+    filter: alpha(opacity=50) !important;
+}
+
+.olControlNavigationHistory  {
+	background-image:none !important;
+	background-repeat:no-repeat;
+	height:24px !important;
+	width:24px !important;
+}
+
+.zoom_in {background-image:url(/zoo-demo/images/zoom_in.png) !important;}
+.pan {background-image:url(/zoo-demo/images/pan.png) !important;}
+.zoom_out {background-image:url(/zoo-demo/images/zoom-out.png) !important;}
+.delete{background-image:url(/zoo-demo/images/delete.png) !important;}
+
+.fg-toolbar {background: #bababa;
+ filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#bababa', endColorstr='#707070'); 
+background:-webkit-gradient(linear, left top, left bottom, from(#bababa), to(#707070)); 
+background:-moz-linear-gradient(top,  #bababa,  #707070); height:48px;width:98%;padding:0px; margin: 10px auto;z-index:10000;  }
+.fg-toolbarfoot { background:#333333; position:absolute;bottom:10px;left:10px;z-index:10000; }
+.fg-toolbar .fg-buttonset { margin-right:1.5em; padding-left: 1px; }
+.fg-toolbar .fg-button { font-size: 1em;  }
+
+.fg-button {outline:0;margin:10px;margin-bottom:0; padding: 7px 10px; text-decoration:none !important; cursor:pointer; position: relative; text-align: center; zoom: 1; }
+.fg-button:hover {background:#b5b5b5;}
+
+.fg-button .ui-icon { position: absolute; top: 2px;  left: 2px; margin:0; }
+			
+a.fg-button { float:left; }
+		
+button.fg-button { width:auto; overflow:visible; }
+			
+.fg-button-icon-left { padding-left: 0; }
+.fg-button-icon-right { padding-right: 0; }
+.fg-button-icon-left .ui-icon { right: auto; left: 0 margin-left: 0; }
+.fg-button-icon-right .ui-icon { left: auto; right: 0; margin-left: 0; }
+			
+.fg-button-icon-solo { display:block; width:8px; text-indent: -9999px; }	 .fg-buttonset { float:left; }
+.fg-buttonset .fg-button { float: left; }
+.fg-buttonset-single .fg-button, 
+.fg-buttonset-multi .fg-button { margin-right: -1px;}
+.fg-button { padding-bottom:5px;}
+.fg-buttonset{background:transparent;
+ width:100%;margin:0;}			
+
+ .fg-button { font-size: 1em;  }
+
+.fullextent {background-image:url(/ZOODEMOREP/spatialtools_files/images/fullex.png) !important;}
+.zoom_in {background-image:url(/ZOODEMOREP/spatialtools_files/images/zoom_in.png) !important;}
+.pan {background-image:url(/ZOODEMOREP/spatialtools_files/images/pan.png) !important;}
+.zoom_out {background-image:url(/ZOODEMOREP/spatialtools_files/images/zoom-out.png) !important;}
+.refresh {background-image:url(/ZOODEMOREP/spatialtools_files/images/refresh.png) !important;}
+.select {background-image:url(/ZOODEMOREP/spatialtools_files/images/select.png) !important;}
+.createpolygon {background-image:url(/ZOODEMOREP/spatialtools_files/images/createpolygon.png) !important;}
+#dialog {display: none;}
+
+
+</style>
+<link href="/zoo-demo/css/jquery-ui-1.8.custom.css" rel="stylesheet" type="text/css" />
+ <link href="/ZOODEMOREP/spatialtools_files/style.css" type="text/css" rel="stylesheet " />
+<link rel="stylesheet" href="/ZOODEMOREP/spatialtools_files/style_002.css" type="text/css"></link><link href="/ZOODEMOREP/spatialtools_files/style.css" type="text/css" rel="stylesheet " />
+}}}

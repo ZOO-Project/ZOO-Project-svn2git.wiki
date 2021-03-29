@@ -1,0 +1,106 @@
+{{{
+#!html
+
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><i class="fa fa-slideshare bfs"></i></span>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
+      <h1 class="section-heading">Presentations</h1>
+      <h2 class="sub-heading">ZOO-Project Presentations</h2>
+      <div class="well well well-heading">
+	<p class="intnp">This is the <a href="./Welcome">ZOO-Project</a> Open WPS Platform workshops section. It provides some of the slides used during the presentations of the project in various conferences.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="bblocks">
+<div class="container">
+  <div class="row dserv vertical-align">
+   <div class="col-md-12">
+        <h2 class="din"><a href="http://zoo-project.org/workshops/" class="doctoc mtm">Presentations index</a></h2>
+    </div>
+   </div>
+  </div>
+
+</div>
+
+<div class="container">
+<div class="row mtpm">
+
+	<div class="col-xs-12 col-sm-3 col-md-3">
+          <div class="thumbnail">
+            <img src="http://foss4g-asia.org/2017/wp-content/uploads/2016/07/FOSS4G_Asia_2016_logo_kolam-800.png"  style="max-width:75px" />
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/slides/FOSS4G-ASIA-2017/#/" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-slideshare"></i> Consult</a></p>
+            </div>
+          </div>
+        </div>
+
+	<div class="col-xs-12 col-sm-3 col-md-3">
+          <div class="thumbnail">
+            <img src="http://2016.foss4g.org/files/foss4g/layout/foss4g-logo_07.png" />
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/slides/FOSS4G-2016/#/" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-slideshare"></i> Consult</a></p>
+            </div>
+          </div>
+        </div>
+
+	<div class="col-xs-12 col-sm-3 col-md-3">
+          <div class="thumbnail">
+            <img src="https://zoo-project.github.io/slides/assets/img/logo-blanc2.png" />
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/slides/FOSS4G-FR-2016/#/" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-slideshare"></i> Consult</a></p>
+            </div>
+          </div>
+        </div>
+
+	<div class="col-xs-12 col-sm-3 col-md-3">
+          <div class="thumbnail">
+            <img src="https://foss4g2015.files.wordpress.com/2014/05/foss4g2015_c.png?w=300" style="max-height: 75px;max-width: 150px" />
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/slides/FOSS4G-2015/#/" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-slideshare"></i> Consult</a></p>
+            </div>
+          </div>
+        </div>
+
+	</div>
+    </div>
+
+
+<div class="paper">
+
+    <div class="container mbp">
+
+<div class="row mtp">
+
+
+
+
+
+<div class="well text-center mtm">
+         <h2 class="ccic">C <span>cba</span></h2>
+         <p class="spg">This document is released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode" target="_blank">CC-BY-SA</a>).</p>
+</div>
+
+</div>
+
+
+  </div>
+</div>
+
+
+    <div class="bblocks">
+ <div class="container">
+  <div class="row tserv">
+   <div class="col-md-12 text-center">
+      <h1 class="stw"><a href="http://zoo-project.org/doc/_build/html/contribute/index.html">Contributor Guide</a></h1>
+     </div>
+   </div>
+</div>
+</div>            
+
+}}}

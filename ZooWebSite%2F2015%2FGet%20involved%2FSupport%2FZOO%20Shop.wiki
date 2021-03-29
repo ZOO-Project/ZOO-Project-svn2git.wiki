@@ -1,0 +1,63 @@
+{{{
+#!html
+
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><i class="fa fa-shopping-cart bfs"></i></span>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
+      <h1 class="section-heading">ZOO Shop</h1>
+      <h2 class="sub-heading">ZOO-Project souvenirs</h2>
+      <div class="well well well-heading">
+	<p class="intnp">...</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="cblock">
+     <div class="container">
+  <div class="row zserv">
+   <div class="col-md-12 text-center">
+
+      <h2>...</h2>
+     </div>
+    </div>
+   </div>
+
+</div>
+
+<div class="container">
+		<div class="row">
+			<div class="col-xs-12 col-md-6 col-sm-6">
+
+
+		</div>
+	</div>
+</div>
+
+<div class="bblocks">
+     <div class="container">
+  <div class="row zserv">
+   <div class="col-md-12 text-center">
+
+      <h2>...</h2>
+     </div>
+    </div>
+   </div>
+
+</div>
+
+<div class="container">
+ <div class="row mtp">
+  <div class="col-xs-12 col-md-12 col-sm-12">
+
+
+
+</div>
+</div>
+</div>
+  
+}}}

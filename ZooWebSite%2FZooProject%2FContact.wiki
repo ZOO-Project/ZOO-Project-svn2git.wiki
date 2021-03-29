@@ -1,0 +1,22 @@
+= Contact the ZOO Tribe =
+
+{{{
+#!html
+	<div class="entry">
+		<p>Please use the zoo-discuss mailing-list to contact the ZOO Tribe</p>
+	</div>
+}}}
+
+= Get in touch =
+
+You can learn more using the following media, please do not hesitate to post ideas, questions and comments at:
+  * ZOO-discuss mailing list:  [http://lists.osgeo.org/cgi-bin/mailman/listinfo/zoo-discuss]
+  * ZOO IRC Channel: 
+{{{
+#!html
+<a href="irc://irc.freenode.net/zoo-project" target="_blank">#zoo-project@irc.freenode.net</a> | <a href="http://webchat.freenode.net/">WebIRC</a> (channel: zoo-project)
+}}} 
+  * ZOO IRC logs ([/../irc/?C=M;O=D IRC logs]).
+
+  * ZOO Twitter: [http://www.twitter.com/ZOO_Project http://www.twitter.com/ZOO_Project]
+  * ZOO Linkedin Group: [http://www.linkedin.com/groups?home=&gid=2532284 http://www.linkedin.com/groups?home=&gid=2532284]

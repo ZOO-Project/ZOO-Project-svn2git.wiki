@@ -1,0 +1,8 @@
+#encoding utf-8
+$menu
+
+#if $content.count("[_message_]")>0
+$content.replace("[_message_]",'<div class="zoo-default"><div class="container"><div class="col-xs-12 col-sm-2 col-lg-2 text-center"><span class="zoo-title "><i class="fa fa-exclamation-triangle bfs"></i></span></div><div class="col-xs-12 col-sm-12 col-lg-10 text-center"><h1 class="section-heading">Unable to load the page</h1><div class="well well well-heading">The file ').replace("[_end_]",' was not found in the Trac backend. Please create a page with this anme before reloading this page.</div></div></div></div>')
+#else
+$content
+#end if

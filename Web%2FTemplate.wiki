@@ -1,0 +1,156 @@
+#from templates.wservice import  *
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>ZOO Project - Open WPS Platform</title>
+<link rel="stylesheet" href="/trac/chrome/common/css/wiki.css" type="text/css" />
+<link rel="stylesheet" type="text/css" href="/trac/chrome/site/default.css" />
+<link rel="stylesheet" type="text/css" href="/zoo-template/main.css" />
+<script type="text/javascript" src="/zoo-template/js/jquery-1.4.min.js"></script>
+<script type="text/javascript" src="/zoo-template/js/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/trac/chrome/common/js/babel.js"></script>
+<script type="text/javascript" src="/trac/chrome/common/js/trac.js"></script>
+<script type="text/javascript"> 
+\$(document).ready(function(){
+
+        \$("#leftcolumn").find("h1,h2,h3,h4,h5,h6").addAnchor("Link to this section");
+
+
+        \$("ul.topnav li a").hover(function() { 
+                
+                //Following events are applied to the subnav itself (moving subnav up and down)
+                \$(this).parent().find("ul.subnav").slideDown('fast').show(); //Drop down the subnav on click
+
+                \$(this).parent().hover(function() {
+                }, function(){  
+                        \$(this).parent().find("ul.subnav").slideUp('slow'); //When the mouse hovers out of the subnav, move it back up
+                });
+
+                //Following events are applied to the trigger (Hover events for the trigger)
+                }).hover(function() { 
+                        \$(this).addClass("subhover"); //On hover over, add class "subhover"
+                }, function(){  //On Hover Out
+                        \$(this).removeClass("subhover"); //On hover out, remove class "subhover"
+        });
+
+        
+});
+</script>
+#try
+$(parseHTML($inputs["id"]["value"]+"Js"))
+#except
+$(parseHTML("ZooWebSite/TwittJs"))
+#end try
+</head>
+
+<body>
+
+   <!-- Begin Wrapper -->
+   <div id="wrapper">
+   
+         <!-- Begin Header -->
+         <div id="header">
+                 <div class="hleft">
+                 <h1 class="title">Open WPS platform</h1>
+                 </div>
+                 
+                 <div class="hright"></div>
+                 <img src="/~nbozon/zoo-pics/OSGeo_incubation.png" style="position:absolute;top: 5px;right: 40px;" width="150" height="63.75" />
+
+
+#set s=server.wiki.getPage("Web/Menu").split(', ')
+<ul class="topnav">
+#for i in $s
+#try
+#set cnt=0
+#for j in server.wiki.getPage("Web/Menu/"+$i).split(', ')
+#if cnt==0
+#try
+#set htitles=server.wiki.getPage("Web/Menu/"+$i+"Links").split(', ')
+<li><a href="#" shape="rect">$i.title()</a>
+<ul class="subnav">
+<li>
+#except
+#set htitles=None
+#end try
+#end if
+<a href="/site/ZooWebSite/#if $htitles is not None#$htitles[$cnt]#else#$j#end if#" shape="rect">#if $htitles is not None#$j#else#$j.title()#end if#</a></li><li>
+#set $cnt=$cnt+1
+#end for
+#try
+#set htitles=server.wiki.getPage("Web/Menu/"+$i+"Links").split(', ')
+</li></ul>
+#except
+#pass
+#end try
+#except
+<li><a href="#if $i!="docs" and $i!="trac"#/site#end if#/#if $i!="Home"#$i#end if#" shape="rect">#if $i!="Home" and $i!="ZOO Project"#$i.title()#else#$i#end if#</a></li>
+#end try
+#end for
+</ul>
+
+#*$(parseHTML('ZooWebSite/Menu'))*#
+
+</div>
+                 <!-- End Header -->
+                 
+         <!-- Begin Faux Columns -->
+                 <div id="faux">
+                 
+                       <!-- Begin Left Column -->
+                       <div id="leftcolumn">
+#if $inputs.has_key("id") and $inputs["id"]["value"]=="NULL"
+$(parseHTML("ZooWebSite/Welcome"))
+#else
+$(parseHTML($inputs['id']['value']))
+#end if
+<div class="clear"></div>
+                       </div>
+                       <!-- End Left Column -->
+$(parseHTML("Web/Right"))
+         </div>                           
+         </div>    
+         <!-- End Faux Columns --> 
+
+         <!-- Begin Footer -->
+         <div id="footer">
+
+<div>
+<div class="menuContainer">
+#for i in $s
+<div class="menuItemList">
+#try
+#set cnt=0
+#for j in server.wiki.getPage("Web/Menu/"+$i).split(', ')
+#if cnt==0
+#try
+#set htitles=server.wiki.getPage("Web/Menu/"+$i+"Links").split(', ')
+#except
+#set htitles=None
+#end try
+<a href="#" shape="rect">$i.title()</a>
+<br/>
+#end if
+<a href="/site/ZooWebSite/#if $htitles is not None#$htitles[$cnt]#else#$j#end if#" shape="rect">#if $htitles is not None#$j#else#$j.title()#end if#</a>
+<br/>
+#set $cnt=$cnt+1
+#end for
+#except
+<a href="/site/$i" shape="rect">$i.title()</a>
+#end try
+</div>
+#end for
+</div>
+<br style="clear:both">
+</div>
+
+$(parseHTML("ZooWebSite/Footer"))
+                
+         </div>
+                 <!-- End Footer -->
+                 
+   </div>
+   <!-- End Wrapper -->
+</body>
+</html>

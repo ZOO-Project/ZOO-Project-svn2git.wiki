@@ -1,0 +1,138 @@
+{{{
+#!html
+
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><i class="fa fa-laptop bfs"></i></span>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
+      <h1 class="section-heading">Workshops</h1>
+      <h2 class="sub-heading">ZOO-Project hands on</h2>
+      <div class="well well well-heading">
+	<p class="intnp">This is the <a href="./Welcome">ZOO-Project</a> Open WPS Platform workshops section. It provides a list of materials available online. </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="bblocks">
+<div class="container">
+  <div class="row dserv vertical-align">
+   <div class="col-md-12">
+      <div class="col-md-6">
+        <h2 class="din"><a href="http://zoo-project.org/workshops/" class="doctoc mtm">Workshops index</a></h2>
+      </div>
+      <div class="col-md-6">
+        <!-- <a href="#" class="btn btn-warning btn-lg pull-right"><i class="fa fa-file-pdf-o"></i> ...</a> -->
+      </div>
+    </div>
+   </div>
+  </div>
+
+</div>
+
+<div class="container">
+<div class="row mtpm">
+
+	<div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="https://2017.foss4g.org/images/rectangle_color_150_350.png" style="padding-top:15px;padding-bottom:15px;max-width: 350px;max-height:500px;">
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2017/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2017</a></p>
+            </div>
+          </div>
+        </div>
+
+	<div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="http://2016.foss4g.org/files/foss4g/layout/foss4g-logo_07.png" style="padding-top:35px;padding-bottom:35px;max-width: 350px;max-height:500px;">
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2016/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2016</a></p>
+            </div>
+          </div>
+        </div>
+
+	<div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="../../img/foss4g-seoul-2015.jpg">
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2015/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2015</a></p>
+            </div>
+          </div>
+        </div>
+
+	<div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="../../img/foss4g-pdx-2014.jpg" class="img-responsive" />
+              <div class="caption text-center">             
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2014/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2014</a></p>
+            </div>
+          </div>
+        </div>
+
+
+	<div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="../../img/foss4g-nth-2013.jpg" class="img-responsive" />
+              <div class="caption text-center">                
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2013/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2013</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="http://zoo-project.org/workshops/_images/foss4gcee2012.png" class="img-responsive" style="padding-top:40px;padding-bottom:40px;max-width: 350px;max-height:500px;" />
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2012/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2012</a></p>         
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xs-12 col-sm-4 col-md-4">
+          <div class="thumbnail">
+            <img src="../../img/foss4g-jp-2010.jpg" class="img-responsive" />
+              <div class="caption text-center">
+                <p class="text-center"><a href="https://zoo-project.github.io/workshops/2010/index.html" class="btn btn-zoo btn-lg mtp" role="button"><i class="fa fa-laptop"></i> Workshop 2010</a></p>         
+            </div>
+          </div>
+        </div>
+	</div>
+    </div>
+
+
+<div class="paper">
+
+    <div class="container mbp">
+
+<div class="row mtp">
+
+
+
+
+
+<div class="well text-center mtm">
+         <h2 class="ccic">C <span>cba</span></h2>
+         <p class="spg">This document is released under the Creative Commons Attribution-ShareAlike 4.0 International Public License (<a href="https://creativecommons.org/licenses/by-sa/4.0/legalcode" target="_blank">CC-BY-SA</a>).</p>
+</div>
+
+</div>
+
+
+  </div>
+</div>
+
+
+    <div class="bblocks">
+ <div class="container">
+  <div class="row tserv">
+   <div class="col-md-12 text-center">
+      <h1 class="stw"><a href="http://zoo-project.org/docs/contribute/index.html">Contributor Guide</a></h1>
+     </div>
+   </div>
+</div>
+</div>            
+
+}}}

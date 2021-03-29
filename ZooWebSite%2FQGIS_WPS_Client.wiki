@@ -1,0 +1,25 @@
+= QGIS WPS Client Video =
+
+You can see here how it is easy to interact with ZOO-Project from your QGIS Desktop application using an up-to-date WPS-Plugin .
+
+== Example using both raster and vector data ==
+
+In the following video you can see how to use QGIS WPS Client with some Vector and Raster dataset and GRASS Services using the WPS-GRASS-Bridge.
+
+{{{
+#!html
+<center>
+<iframe title="YouTube video player" class="youtube-player" type="text/html" width="480" height="390" src="http://www.youtube.com/embed/DzgFIox3FA8?hd=1" frameborder="0" allowFullScreen></iframe>
+</center>
+}}}
+
+== Example using vector data ==
+
+In the following video you can see how to use QGIS WPS Client with some Vector dataset.
+
+{{{
+#!html
+<center>
+<iframe title="YouTube video player" class="youtube-player" type="text/html" width="480" height="390" src="http://www.youtube.com/embed/sybnqcWHfGg?hd=1" frameborder="0" allowFullScreen></iframe>
+</center>
+}}}

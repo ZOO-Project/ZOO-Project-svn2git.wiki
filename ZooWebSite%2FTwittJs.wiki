@@ -1,0 +1,43 @@
+{{{
+#!html
+
+<style>
+
+.twitts,.donate{
+	background: #ffcd0b;
+        filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffff', endColorstr='#ffcd0b'); /* for IE */
+        background:-webkit-gradient(linear, left top, left bottom, from(#ffffff), to(#ffcd0b)); /* for webkit browsers */
+        background:-moz-linear-gradient(top,  #ffffff,  #ffcd0b); /* for firefox 3.6+ */
+	width: 98%;
+	height:100px;
+	margin-bottom: 1em;
+	border:0;
+	padding:1%;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+        border-radius: 5px;
+}
+.donate{
+        background: #ffcd0b;
+        filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffcd0b', endColorstr='#ffffff'); /* for IE */
+        background:-webkit-gradient(linear, left top, left bottom, from(#ffcd0b), to(#ffffff)); /* for webkit browsers */
+        background:-moz-linear-gradient(top,  #ffcd0b,  #ffffff); /* for firefox 3.6+ */
+}
+.donate input{
+border: 0;
+}
+.twitts img{
+width:120px;
+height:30px;
+ position: relative;
+ left: 40px;
+padding:0;
+margin:0;
+}
+.twitts h1{
+margin-bottom:10px;
+padding-bottom:0;
+}
+</style>
+
+}}}

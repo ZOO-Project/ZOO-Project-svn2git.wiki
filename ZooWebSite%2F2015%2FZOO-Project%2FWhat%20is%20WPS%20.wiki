@@ -1,0 +1,142 @@
+{{{
+#!html
+
+<div class="zoo-default">
+  <div class="container">
+    <div class="col-xs-12 col-sm-2 col-lg-2 text-center">
+      <span class="zoo-title "><i class="fa fa-cogs bfs"></i></span>
+    </div>
+    <div class="col-xs-12 col-sm-12 col-lg-10 text-center">	
+      <h1 class="section-heading">What is WPS ?</h1>
+      <h2 class="sub-heading">Web Processing Service</h2>
+      <div class="well well well-heading">
+	<p class="intnp">The <a href="http://opengeospatial.org"
+	target="_blank">OpenGIS®</a> Web Processing Service
+	(<a href="http://www.opengeospatial.org/standards/wps" target="_blank">WPS</a>)
+	Interface Standard provides rules for standardizing inputs
+	and outputs (requests and responses) for geospatial processing
+	services. The standard also defines how a client can request the execution of a process, and how the output from the process is handled.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bblocks">
+ <div class="container">
+  <div class="row zserv">
+   <div class="col-md-12 text-center">
+      <h2>Web Processing Service</h2>
+      
+     </div>
+   </div>
+</div>
+</div>
+
+
+  <div class="zoo-content">
+    <div class="container">
+    <div class="col-xs-12 col-sm-8 col-lg-8">
+<h2 class="st">Overview</h2>
+<p class="sp"><b>WPS</b> defines a standardized interface that facilitates the
+  publishing of geospatial processes, and the discovery and binding
+  to those processes by client applications. <i>Processes</i>' include any algorithm,
+  calculation or model that operates on spatially referenced
+  data. 'Publishing' means making available machine readable binding
+  information as well as human readable metadata that allows service
+  discovery and use. </p>
+<p class="sp"><b>WPS</b> can be configured to offer any sort of GIS functionality to clients across a
+network, including access to pre-programmed calculations and/or computation models
+that operate on spatially referenced data. A WPS may offer calculations as simple as
+subtracting one set of spatially referenced numbers from another, or as complicated as an
+environnemntal  model. The data required by the WPS can be delivered across a
+network, or available at the server.</p>
+
+<h2 class="st">OpenGIS® WPS 1.0.0 specification</h2>
+      
+<p class="sp"> The <b>WPS</b> interface specification provides mechanisms to identify the spatially referenced data
+required by the calculation, initiate the calculation, and manage the output from the
+calculation so that the client can access it. </p>
+<p class="sp"> The <b>WPS</b> specification is designed to allow a service provider to expose a web accessible
+process in a way that allows clients to input data and
+execute the process with no specialized knowledge of the underlying physical process
+interface or API <a href="http://www.opengeospatial.org/standards/wps" target="_blank">[...]</a></p>
+</div>
+
+<div class="col-xs-12 col-sm-4 col-lg-4">
+<h2 class="ht">Resources</h2>
+<ul class="list-group list-group">
+  <li class="list-group-item list-group-item3"><a
+  href="http://portal.opengeospatial.org/files/?artifact_id=24151"
+  target="_blank">
+  <i class="fa fa-external-link"></i> OpenGIS® WPS 1.0.0 specification</a></li>
+  <li class="list-group-item list-group-item3"><a href="http://schemas.opengis.net/wps/1.0.0/" target="_blank"><i class="fa fa-external-link"></i> WPS 1.0.0 schemas</a></li>
+
+ <li class="list-group-item list-group-item3"><a href="https://portal.opengeospatial.org/files/14-065" target="_blank">
+    <i class="fa fa-external-link"></i> OpenGIS® WPS 2.0 specification</a></li>
+  <li class="list-group-item list-group-item3"><a href="http://schemas.opengis.net/wps/2.0/" target="_blank"><i class="fa fa-external-link"></i> WPS 2.0 schemas</a></li>
+
+</ul>
+
+<h2 class="htl">Why using ZOO-Project ?</h2>
+<div class="well well well-cont"> 
+      <a href="./Why Using ZOO"><img class="img-responsive" src="/img/zoo-landscape.png" /></a>
+</div>
+</div>
+
+
+</div>
+</div>
+
+<div class="bblock">
+  <div class="container">
+<div class="col-md-12 text-center">
+<h1 class="stw  mtp mbp">WPS operations</h1>
+</div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+
+      <h2><i class="fa fa-list fa-1x"></i> GetCapabilities</h2>
+	<div class="well well well-cont">
+	  <p class="intnp">The <b>GetCapabilities</b> operation returns service-level metadata information. It provides the list of available services.</p>
+	  </div>
+	  <a href="#" class="btn btn-warning btn-lg">View example</a>
+    </div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+      <h2><i class="fa fa-cog fa-1x"></i> DescribeProcess</h2>
+	<div class="well well well-cont">
+	  <p class="intnp">The <b>DescribeProcess</b> operation returns a description of a process, including its supported inputs and outputs.</p>
+	  </div>
+	  <a href="#" class="btn btn-warning btn-lg">View example</a>
+    </div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+      <h2><i class="fa fa-rocket fa-1x"></i> Execute</h2>
+	<div class="well well well-cont">
+	  <p class="intnp"> The <b>Execute</b> operation runs an available process and returns one or several output produced by this process</p>
+	</div>
+	<a href="#" class="btn btn-warning btn-lg">View example</a>
+    </div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+      <h2><i class="fa fa-rocket fa-1x"></i> GetStatus</h2>
+	<div class="well well well-cont">
+	  <p class="intnp">The <b>GetStatus</b> operation returns ...</p>
+	  </div>
+	  <a href="#" class="btn btn-warning btn-lg">View example</a>
+    </div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+      <h2><i class="fa fa-rocket fa-1x"></i> GetResult</h2>
+	<div class="well well well-cont">
+	  <p class="intnp">The <b>GetResult</b> operation returns ...</p>
+	  </div>
+	  <a href="#" class="btn btn-warning btn-lg">View example</a>
+    </div>
+    <div class="col-xs-12 col-sm-4 col-lg-4 text-center">
+      <h2><i class="fa fa-rocket fa-1x"></i> Execute</h2>
+	<div class="well well well-cont">
+	  <p class="intnp"> The <b>Dismiss</b> operation returns ...</p>
+	</div>
+	<a href="#" class="btn btn-warning btn-lg">View example</a>
+    </div>
+
+</div>
+</div>
+
+}}}
